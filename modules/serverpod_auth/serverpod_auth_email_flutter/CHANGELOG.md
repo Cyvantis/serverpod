@@ -1,3 +1,9 @@
+## 3.0.1
+- Expose everything
+
+## 3.0.0
+- Cyvantis version
+
 ## 2.9.1
 - feat: Makes it possible to configure a default page for `SignInWithEmailDialog`.
 - feat: Adds lints to project template.
